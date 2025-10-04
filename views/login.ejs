@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <style>
+        #Login{
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            background-color: beige;
+            border: 3px solid black;
+            margin-left: 80vh;
+            margin-right: 80vh;
+            margin-top: 20vh;
+            text-align: center;
+            gap: 20px;
+        }
+        input{
+            margin-bottom: 10px;
+        }
+        button{
+            background-color: brown;
+            color: black;
+        }
+        button:hover{
+            background-color: beige;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<body>
+    <div id="Login">
+    <h1>Login</h1>
+    <form action="/user/Login" method="post">
+
+        <label>Email</label>
+        <input type="email" required name = "email"><br>
+
+        <label>Password</label>
+        <input type="password" required name = "password"><br>
+
+        <button type="submit">Login</button>
+    </form>
+    </div>
+</body>
+</html>
